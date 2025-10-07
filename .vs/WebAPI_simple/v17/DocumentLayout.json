@@ -1,0 +1,726 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\controllers\\publisherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:controllers\\publisherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\webapi_simple.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:webapi_simple.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\dto\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\dto\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\dto\\publisherwithbooksandauthorsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\dto\\publisherwithbooksandauthorsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\dto\\publisherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\dto\\publisherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\dto\\imageuploadrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\dto\\imageuploadrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\dto\\getallbooksqueydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\dto\\getallbooksqueydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\dto\\addpublisherrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\dto\\addpublisherrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\domain\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\domain\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\ibookrepository.cs\\repositories\\localimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:ibookrepository.cs\\repositories\\localimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\domain\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\domain\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\ibookrepository.cs\\repositories\\iimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:ibookrepository.cs\\repositories\\iimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\domain\\book_author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\domain\\book_author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\ibookrepository.cs\\repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:ibookrepository.cs\\repositories\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\ibookrepository.cs\\repositories\\sqlauthorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:ibookrepository.cs\\repositories\\sqlauthorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\controllers\\authscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:controllers\\authscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\dto\\bookwithauthorandpublisherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\dto\\bookwithauthorandpublisherdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\ibookrepository.cs\\repositories\\sqlbookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:ibookrepository.cs\\repositories\\sqlbookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\ibookrepository.cs\\repositories\\ipublisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:ibookrepository.cs\\repositories\\ipublisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\dto\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\dto\\authordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\dto\\addbookrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\dto\\addbookrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\dto\\addauthorrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\dto\\addauthorrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\domain\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\domain\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\domain\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\domain\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\models\\domain\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:models\\domain\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\ibookrepository.cs\\repositories\\sqlpublisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:ibookrepository.cs\\repositories\\sqlpublisherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\ibookrepository.cs\\repositories\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:ibookrepository.cs\\repositories\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\ibookrepository.cs\\repositories\\iauthorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:ibookrepository.cs\\repositories\\iauthorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\ibookrepository.cs\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:ibookrepository.cs\\repositories\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\customactionfilters\\validatemodelattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:customactionfilters\\validatemodelattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\WebAPI_simple\\.github\\WebAPI_simple\\Migrations\\20250922180124_InitialMigrationForWebAPI_simpleDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250922180124_InitialMigrationForWebAPI_simpleDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\migrations\\20251002025913_initialcreatefulldatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:migrations\\20251002025913_initialcreatefulldatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|e:\\webapi_simple\\.github\\webapi_simple\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB128AB7-EDD8-40A2-AFC3-6CB95B016998}|WebAPI_simple.csproj|solutionrelative:migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 178,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 189,
+          "SelectedChildIndex": 24,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebAPI_simple.csproj",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\WebAPI_simple.csproj",
+              "RelativeDocumentMoniker": "WebAPI_simple.csproj",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\WebAPI_simple.csproj",
+              "RelativeToolTip": "WebAPI_simple.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-06T15:52:43.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "20251002025913_InitialCreateFullDatabase.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Migrations\\20251002025913_InitialCreateFullDatabase.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251002025913_InitialCreateFullDatabase.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Migrations\\20251002025913_InitialCreateFullDatabase.cs",
+              "RelativeToolTip": "Migrations\\20251002025913_InitialCreateFullDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFABAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T02:59:13.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ImageUploadRequestDTO.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\ImageUploadRequestDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\ImageUploadRequestDTO.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\ImageUploadRequestDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\ImageUploadRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:47:38.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ImagesController.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Controllers\\ImagesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ImagesController.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Controllers\\ImagesController.cs",
+              "RelativeToolTip": "Controllers\\ImagesController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAA3wAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:46:55.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LocalImageRepository.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\LocalImageRepository.cs",
+              "RelativeDocumentMoniker": "IBookRepository.cs\\Repositories\\LocalImageRepository.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\LocalImageRepository.cs",
+              "RelativeToolTip": "IBookRepository.cs\\Repositories\\LocalImageRepository.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAgwGAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:37:33.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IImageRepository.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\IImageRepository.cs",
+              "RelativeDocumentMoniker": "IBookRepository.cs\\Repositories\\IImageRepository.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\IImageRepository.cs",
+              "RelativeToolTip": "IBookRepository.cs\\Repositories\\IImageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:33:11.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Image.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\Domain\\Image.cs",
+              "RelativeDocumentMoniker": "Models\\Domain\\Image.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\Domain\\Image.cs",
+              "RelativeToolTip": "Models\\Domain\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T01:25:56.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T01:50:33.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:54:21.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PublisherWithBooksAndAuthorsDTO.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\PublisherWithBooksAndAuthorsDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\PublisherWithBooksAndAuthorsDTO.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\PublisherWithBooksAndAuthorsDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\PublisherWithBooksAndAuthorsDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:53:47.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PublisherDTO.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\PublisherDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\PublisherDTO.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\PublisherDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\PublisherDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:53:37.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetAllBooksQuEyDto.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\GetAllBooksQuEyDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\GetAllBooksQuEyDto.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\GetAllBooksQuEyDto.cs",
+              "RelativeToolTip": "Models\\DTO\\GetAllBooksQuEyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:52:55.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddPublisherRequestDTO.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\AddPublisherRequestDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\AddPublisherRequestDTO.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\AddPublisherRequestDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\AddPublisherRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:52:41.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Book_Author.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\Domain\\Book_Author.cs",
+              "RelativeDocumentMoniker": "Models\\Domain\\Book_Author.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\Domain\\Book_Author.cs",
+              "RelativeToolTip": "Models\\Domain\\Book_Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:52:25.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Book.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\Domain\\Book.cs",
+              "RelativeDocumentMoniker": "Models\\Domain\\Book.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\Domain\\Book.cs",
+              "RelativeToolTip": "Models\\Domain\\Book.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA7wBcAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:52:13.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Author.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\Domain\\Author.cs",
+              "RelativeDocumentMoniker": "Models\\Domain\\Author.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\Domain\\Author.cs",
+              "RelativeToolTip": "Models\\Domain\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:51:59.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:51:48.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "20250922180124_InitialMigrationForWebAPI_simpleDb.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Migrations\\20250922180124_InitialMigrationForWebAPI_simpleDb.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250922180124_InitialMigrationForWebAPI_simpleDb.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Migrations\\20250922180124_InitialMigrationForWebAPI_simpleDb.cs",
+              "RelativeToolTip": "Migrations\\20250922180124_InitialMigrationForWebAPI_simpleDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:51:44.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ValidateModelAttribute.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\CustomActionFilters\\ValidateModelAttribute.cs",
+              "RelativeDocumentMoniker": "CustomActionFilters\\ValidateModelAttribute.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\CustomActionFilters\\ValidateModelAttribute.cs",
+              "RelativeToolTip": "CustomActionFilters\\ValidateModelAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T00:43:30.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BookWithAuthorAndPublisherDTO.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\BookWithAuthorAndPublisherDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\BookWithAuthorAndPublisherDTO.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\BookWithAuthorAndPublisherDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\BookWithAuthorAndPublisherDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T03:46:50.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AddAuthorRequestDTO.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\AddAuthorRequestDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\AddAuthorRequestDTO.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\AddAuthorRequestDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\AddAuthorRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T03:57:49.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AddBookRequestDTO.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\AddBookRequestDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\AddBookRequestDTO.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\AddBookRequestDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\AddBookRequestDTO.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T03:57:23.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PublishersController.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Controllers\\PublishersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PublishersController.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Controllers\\PublishersController.cs",
+              "RelativeToolTip": "Controllers\\PublishersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T03:20:34.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SQLPublisherRepository.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\SQLPublisherRepository.cs",
+              "RelativeDocumentMoniker": "IBookRepository.cs\\Repositories\\SQLPublisherRepository.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\SQLPublisherRepository.cs",
+              "RelativeToolTip": "IBookRepository.cs\\Repositories\\SQLPublisherRepository.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAkwEYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T03:20:18.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IPublisherRepository.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\IPublisherRepository.cs",
+              "RelativeDocumentMoniker": "IBookRepository.cs\\Repositories\\IPublisherRepository.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\IPublisherRepository.cs",
+              "RelativeToolTip": "IBookRepository.cs\\Repositories\\IPublisherRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T03:20:03.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Publisher.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\Domain\\Publisher.cs",
+              "RelativeDocumentMoniker": "Models\\Domain\\Publisher.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\Domain\\Publisher.cs",
+              "RelativeToolTip": "Models\\Domain\\Publisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T03:07:13.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Controllers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthorsController.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "Controllers\\AuthorsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:59:06.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SQLAuthorRepository.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\SQLAuthorRepository.cs",
+              "RelativeDocumentMoniker": "IBookRepository.cs\\Repositories\\SQLAuthorRepository.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\SQLAuthorRepository.cs",
+              "RelativeToolTip": "IBookRepository.cs\\Repositories\\SQLAuthorRepository.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAqwCYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:58:54.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IAuthorRepository.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\IAuthorRepository.cs",
+              "RelativeDocumentMoniker": "IBookRepository.cs\\Repositories\\IAuthorRepository.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\IAuthorRepository.cs",
+              "RelativeToolTip": "IBookRepository.cs\\Repositories\\IAuthorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:58:17.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SQLBookRepository.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\SQLBookRepository.cs",
+              "RelativeDocumentMoniker": "IBookRepository.cs\\Repositories\\SQLBookRepository.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\SQLBookRepository.cs",
+              "RelativeToolTip": "IBookRepository.cs\\Repositories\\SQLBookRepository.cs",
+              "ViewState": "AgIAACoBAAAAAAAAAAAIwD8BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:49:33.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "IBookRepository.cs\\Repositories\\IBookRepository.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\IBookRepository.cs",
+              "RelativeToolTip": "IBookRepository.cs\\Repositories\\IBookRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:49:17.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AuthorDTO.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\AuthorDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\AuthorDTO.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\AuthorDTO.cs",
+              "RelativeToolTip": "Models\\DTO\\AuthorDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:47:07.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BooksController.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Controllers\\BooksController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAqwCIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:26:26.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthsController.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Controllers\\AuthsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthsController.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Controllers\\AuthsController.cs",
+              "RelativeToolTip": "Controllers\\AuthsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:18:56.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "IBookRepository.cs\\Repositories\\AuthRepository.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\AuthRepository.cs",
+              "RelativeToolTip": "IBookRepository.cs\\Repositories\\AuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:18:25.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "IBookRepository.cs\\Repositories\\IAuthRepository.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\IBookRepository.cs\\Repositories\\IAuthRepository.cs",
+              "RelativeToolTip": "IBookRepository.cs\\Repositories\\IAuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:18:00.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\LoginRequestDto.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\LoginRequestDto.cs",
+              "RelativeToolTip": "Models\\DTO\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:17:24.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\RegisterRequestDto.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\DTO\\RegisterRequestDto.cs",
+              "RelativeToolTip": "Models\\DTO\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:17:04.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-23T02:16:40.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAABMAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:16:31.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:15:15.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\Domain\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\Domain\\ApplicationUser.cs",
+              "ToolTip": "E:\\WebAPI_simple\\.github\\WebAPI_simple\\Models\\Domain\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\Domain\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:14:51.708Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 67,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

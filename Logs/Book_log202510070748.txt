@@ -1,0 +1,8 @@
+2025-10-07 07:48:06.340 +07:00 [INF] Executed DbCommand (307ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2025-10-07 07:48:06.442 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'System.String'.
+2025-10-07 07:48:06.462 +07:00 [INF] Executed action WebAPI_simple.Controllers.AuthsController.Login (WebAPI_simple) in 6962.9245ms
+2025-10-07 07:48:06.472 +07:00 [INF] Executed endpoint 'WebAPI_simple.Controllers.AuthsController.Login (WebAPI_simple)'
+2025-10-07 07:48:06.500 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7288/api/Auths/Login - 400 null text/plain; charset=utf-8 10058.9546ms

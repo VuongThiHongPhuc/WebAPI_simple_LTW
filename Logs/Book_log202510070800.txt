@@ -1,0 +1,7 @@
+2025-10-07 08:00:46.191 +07:00 [INF] Request starting HTTP/2 POST https://localhost:7288/api/Auths/Register - application/json 108
+2025-10-07 08:00:46.201 +07:00 [INF] Executing endpoint 'WebAPI_simple.Controllers.AuthsController.Register (WebAPI_simple)'
+2025-10-07 08:00:46.204 +07:00 [INF] Route matched with {action = "Register", controller = "Auths"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(WebAPI_simple.Models.DTO.RegisterRequestDto) on controller WebAPI_simple.Controllers.AuthsController (WebAPI_simple).
+2025-10-07 08:00:46.218 +07:00 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-07 08:00:46.222 +07:00 [INF] Executed action WebAPI_simple.Controllers.AuthsController.Register (WebAPI_simple) in 13.658ms
+2025-10-07 08:00:46.239 +07:00 [INF] Executed endpoint 'WebAPI_simple.Controllers.AuthsController.Register (WebAPI_simple)'
+2025-10-07 08:00:46.241 +07:00 [INF] Request finished HTTP/2 POST https://localhost:7288/api/Auths/Register - 400 null application/problem+json; charset=utf-8 52.8099ms
